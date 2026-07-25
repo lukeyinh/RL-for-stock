@@ -1,0 +1,8 @@
+# Ignore model checkpoints & cache
+__pycache__/
+.vscode/
+checkpoints/
+
+# Ignore data folders and run logs
+data/
+runs/
