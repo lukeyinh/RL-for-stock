@@ -1,10 +1,11 @@
+# Test-Run
 import abc
 import numpy as np
 import typing as tt
 
 class ActionSelector(abc.ABC):
     """
-    Abstract class which converts scores to the actions
+    Abstract class which converts scores to the actions # Test-run
     """
     @abc.abstractmethod
     def __call__(self, scores: np.ndarray) -> np.ndarray:
@@ -13,7 +14,7 @@ class ActionSelector(abc.ABC):
 
 class ArgmaxActionSelector(ActionSelector):
     """
-    Selects actions using argmax
+    Selects actions using argmax 
     """
     def __call__(self, scores: np.ndarray) -> np.ndarray:
         return np.argmax(scores, axis=1)

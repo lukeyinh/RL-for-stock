@@ -1,3 +1,4 @@
+# Test-Run
 from pathlib import Path
 import time
 from datetime import datetime
@@ -8,7 +9,7 @@ import numpy as np
 import torch
 import torch.nn as nn
 import torch.optim as optim
-gpu_id = 0 # Change to your desired GPU index (e.g., 0, 1, 2)
+gpu_id = 0 # Change to your desired GPU index (e.g., 0, 1, 2)  # Test-run
 device = torch.device(f"cuda:{gpu_id}" if torch.cuda.is_available() else "cpu")
 
 from gymnasium import wrappers
